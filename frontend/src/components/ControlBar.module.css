@@ -1,0 +1,98 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: var(--r-md);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  transition: background 0.15s var(--ease), opacity 0.15s, transform 0.1s;
+  cursor: pointer;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  color: var(--text-primary);
+}
+
+.btn:active { transform: scale(0.97); }
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Start */
+.start {
+  background: var(--accent);
+  color: #0a1a14;
+  border-color: var(--accent);
+}
+
+.start:hover:not(:disabled) {
+  background: #00ffb0;
+}
+
+/* Stop */
+.stop {
+  background: var(--warn-glow);
+  color: var(--warn);
+  border-color: rgba(255,107,74,0.35);
+}
+
+.stop:hover {
+  background: rgba(255,107,74,0.22);
+}
+
+/* Secondary */
+.secondary {
+  background: var(--bg-elevated);
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+/* Icon-only */
+.icon {
+  padding: 9px 10px;
+  background: var(--bg-elevated);
+  border-color: var(--border);
+  color: var(--text-hint);
+}
+
+.icon:hover {
+  background: var(--bg-hover);
+  color: var(--text-secondary);
+}
+
+.icon.active {
+  color: var(--accent);
+  border-color: rgba(0,229,160,0.25);
+  background: var(--accent-glow);
+}
+
+/* Spinner animation */
+.spin {
+  animation: spin 0.8s linear infinite;
+}
+
+/* Error */
+.error {
+  font-size: 13px;
+  color: var(--warn);
+  padding: 6px 10px;
+  background: var(--warn-glow);
+  border-radius: var(--r-sm);
+  border: 1px solid rgba(255,107,74,0.2);
+}

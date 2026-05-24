@@ -1,0 +1,30 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 10px 24px;
+  background: linear-gradient(90deg, rgba(201,68,50,0.18), rgba(255,107,74,0.18), rgba(201,68,50,0.18));
+  border-bottom: 1px solid rgba(255,107,74,0.25);
+  animation: fade-in 0.25s var(--ease);
+}
+
+.severe {
+  animation: shake 0.45s ease-in-out;
+  background: linear-gradient(90deg, rgba(201,68,50,0.3), rgba(255,107,74,0.3), rgba(201,68,50,0.3));
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--warn);
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--text-hint);
+}
+
+@media (max-width: 600px) {
+  .hint { display: none; }
+}
